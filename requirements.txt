@@ -1,0 +1,7 @@
+streamlit
+pandas
+scikit-learn
+google-play-scraper
+requests
+groq
+python-dotenv
